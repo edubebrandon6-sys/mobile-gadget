@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Gadgethub</title>
+    <link rel="stylesheet" href="style.css">
+     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+     <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!--- SCROLL -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<!-- SWIPER -->
+ <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+</head>
+<body>
+    <div class="top-bar">
+        Free Delivery on Selected Orders! Shop Today.
+    </div>
+    <!-- HEADER -->
+
+
+    <header class="header">
+        <div class="top-header">
+           <a href="#" class="logo">MOBILE <span>GADGET</span></a>
+           <div class="search-box">
+            <input type="text" placeholder="Search Products..." id="search">
+            <button><i class='bx bx-search'></i></button>
+           </div>
+           <div class="nav-icons">
+            <div> 
+                <button class="account-btn">
+                     <i class='bx bx-user' class="user"></i>
+                </button>
+               
+            </div>
+            <div class="cart">
+               <i data-lucide="shopping-cart" class="icon"></i>
+                 <span id="cart-count">0</span>
+            </div>
+           </div>
+           <button id="menu" aria-label="Open navigation">
+              <i class="fas fa-bars"></i>
+           </button>
+        </div>
+        <nav class="nav">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#shop" class="nav-link">Shop</a>
+            <a href="#flashsales" class="nav-link">FlashSales</a>
+            <a href="#category" class="nav-link">Categories</a>
+            <a href="#brand" class="nav-link">Brand</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#blog" class="nav-link">Blog</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <!------------ Account Overlay ------------>
+
+
+    <div class="account-overlay" id="account-overlay"></div>
+   
+    <!-- Account sidebar -->
+
+
+     <div class="account-sidebar" id="account-sidebar">
+        <div class="account-header">
+            <h3>My Account</h3>
+            <button id="closeAccount">&times;</button>
+        </div>
+        <div class="account-profile">
+            <i class='bx bx-user'></i>
+            <h4>Edube Brandon</h4>
+            <p>Edubebrandon13@icloud.com</p>
+        </div>
+        <div class="account-links">
+            <a href="#">My Profile</a>
+            <a href="#">Email</a>
+            <a href="#">Change Password</a>
+        </div>
+        <button class="logout-btn">
+            Logout
+        </button>
+     </div>
+
+    <!-- HERO -->
+
+
+     <section class="hero" id="home">
+        <div class="hero-container">
+
+        
+        <div class="hero-content active">
+            <div class="hero-text" data-aos="fade-up" data-aos-once="false">
+                <span class="subtitle">
+                    <i class='bx bxs-crown'></i>
+                   <span> Premium</span> Mobile Store
+                  
+                </span>
+                <h1>  Discover Amazing <span>Products Every Day!</span></h1>
+                <p>Latest Phones Unbeatable Price,
+                    and a smoother shopping experience.
+                </p>
+               <div class="button">
+                <a href="#shop" class="btn">
+                    Shop Now →
+                </a>
+               </div>
+                </div>
+               <div class="hero-image"  data-aos="zoom-in" data-aos-once="false">
+                <img src="amanz-AoV1tpTXoHM-unsplash-removebg-preview (1).png" alt="">
+               </div>
+        </div>
+
+        <!-- hero-content 2 -->
+
+         <div class="hero-content">
+            <div class="hero-text" data-aos="fade-up" data-aos-once="false">
+                <span class="subtitle">
+                    <i class='bx bxs-crown'></i>
+                    <span>Premium</span> Mobile Store
+                   
+                    
+                </span>
+                <h1> Upgrade Your <span>Gadget Today!</span></h1>
+                <p>Discover technology that makes life easier.
+                    and a smoother shopping experience.
+                </p>
+               <div class="button">
+                <a href="#shop" class="btn">
+                    Explore Now →
+                </a>
+               </div>
+                </div>
+               <div class="hero-image"  data-aos="zoom-in" data-aos-once="false">
+                <img src="Champagne iPhone 16 Pro Duo.png" alt="">
+               </div>
+        </div>
+
+        <!-- HERO CONTENT 3 -->
+
+         <div class="hero-content">
+            <div class="hero-text" data-aos="fade-up" data-aos-once="false">
+                <span class="subtitle">
+                    <i class='bx bxs-crown'></i>
+                  <span>Premium</span> Mobile Store
+                </span>
+                <h1>Discover Amazing <span>Deals EveryDay!</span></h1>
+                <p>Find the latest product at affordable prices,
+                    and a smoother shopping experience.
+                </p>
+               <div class="button">
+                <a href="#shop" class="btn">
+                    Shop Now →
+                </a>
+               </div>
+                </div>
+               <div class="hero-image"  data-aos="zoom-in" data-aos-once="false">
+                <img src="amanz-mzNVfDZMUPA-unsplash-removebg-preview.png" alt="">
+               </div>
+        </div>
+        <div class="dots">
+            <button class="dot active"></button>
+            <button class="dot"></button>
+            <button class="dot"></button>
+        </div>
+        </div>
+     </section>
+
+     <!-- Benefits -->
+
+     <section class="benefits container"data-aos="fade-up" data-aos-once="false" >
+        <!--Benefit 1-->
+        <div class="benefit">
+             <i class="fas fa-truck"></i>
+            <div><h4>Free Shipping</h4><p>On all Orders</p></div>
+        </div>
+
+        <!--Benefit 2-->
+
+        <div class="benefit">
+             <i class="fas fa-shield-alt"></i>
+            <div><h4>Secure Payment</h4><p>100% Safe</p></div>
+        </div>
+        <!--Benefit 3-->
+        <div class="benefit">
+             <i class="fas fa-undo"></i>
+            <div><h4>7 Days Return</h4><p>Return Policy</p></div>
+        </div>
+        <!--Benefit 4-->
+        <div class="benefit">
+              <i class="fas fa-headset"></i>
+            <div><h4>24/7 Support</h4><p>We're to Help</p></div>
+        </div>
+     </section>
+
+
+     <!-- SECTION ABOUT -->
+
+      <section class="about-section" id="about">
+        <div class="container about-container">
+            <div class="about-image"  data-aos="flip-left">
+                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900" alt="">
+            </div>
+            <div class="about-content" data-aos="fade-right">
+                <span class="about-tag">About Us</span>
+                <h2>Your <span>Trusted</span> Mobile Shop</h2>
+                <p>At MobileGadget,we bring the latest smartphones,gadgets and accessories with the best prices and reliable service.Shop with Confidence!</p>
+                 <a href="#shop" class="about-btn">
+                Discover More &rarr;
+            </a>
+            </div>
+           
+        </div>
+      </section>
+
+     <!-- CATEGORY -->
+
+      <section class="section container" id="category">
+        <div class="section-heading" data-aos="fade-up">
+            <div>
+                <span class="head">Shop by Category</span>
+                <h1 class="what">Find What You Need</h1>
+            </div>
+            <a href="#" id="view-all">
+                View All Categories→
+            </a>
+        </div>
+
+        <!-- CATEGORY-GRID -->
+
+         <div class="category-grid" >
+
+            <!-- CATEGORY-CARD 1-->
+
+             <button class="category-card">
+                <img src="Champagne iPhone 16 Pro Duo.png" alt="Phone">
+                <h4>SmartPhones</h4>
+             </button>
+
+              <!-- CATEGORY-CARD 2-->
+
+             <button class="category-card" >
+                 <img src="airpod-removebg-preview.png" alt="airpod">
+                <h4>Earbuds $ HeadPhones</h4>
+             </button>
+
+             <!-- CATEGORY-CARD 3-->
+
+             <button class="category-card">
+                 <img src="smartwatch-removebg-preview.png" alt="watch">
+                <h4>Smartwatches</h4>
+             </button>
+
+              <!-- CATEGORY-CARD 4-->
+
+             <button class="category-card" >
+                <img src="ipad-removebg-preview.png" alt="">
+                <h4>Tablets</h4>
+             </button>
+
+              <!-- CATEGORY-CARD 5-->
+
+             <button class="category-card" >
+                <img src="charger-removebg-preview.png" alt="">
+                <h4>Accessories</h4>
+             </button>
+
+               <!-- CATEGORY-CARD 6-->
+
+             <button class="category-card" >
+                <img src="powerbank-removebg-preview.png" alt="">
+                <h4>Power Bank</h4>
+             </button>
+         </div>
+      </section>
+      <section class="section container">
+        <h2 class="category-title">Selected Category</h2>
+        <div class="product-container"></div>
+      </section>
+
+      <!-- BRAND -->
+
+       <section class="section container" id="brand">
+        <div class="section-heading" data-aos="fade-right">
+            <div>
+           <span class="head">Shop by Brand</span>
+            <h1 class="what">Find What You Need</h1>
+            </div>
+            <a href="#" id="view-all">
+                View All Brands →
+            </a>
+        </div>
+
+        <!-- BRAND GRID -->
+
+        <div class="brand-grid">
+            <!--BRAND CARD 1-->
+
+           <button class="brand-card" >
+            <img src="Apple-Logo-removebg-preview.png" alt="Apple">
+           </button>
+
+           <!--BRAND CARD 2-->
+
+           <button class="brand-card" >
+            <img src="samsung-removebg-preview.png" alt="Samsung">
+           </button>
+
+           <!--BRAND CARD 3-->
+
+           <button class="brand-card" >
+            <img src="https://dashboardicons.com/api/icons/external/simpleicons/vivo/brand.png" alt="Vivo">
+           </button>
+
+            <!--BRAND CARD 4-->
+
+           <button class="brand-card" >
+            <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/oppo-mobile-logo-icon.png" alt="Oppo">
+           </button>
+
+            <!--BRAND CARD 5-->
+
+           <button class="brand-card" >
+            <img src="tecno-brand-logo-phone-symbol-name-black-design-chinese-mobile-illustration-free-vector-removebg-preview (1).png" alt="Tecno">
+           </button>
+
+            <!--BRAND CARD 6-->
+
+           <button class="brand-card">
+            <img src="infinix-removebg-preview.png" alt="Infinix">
+           </button>
+        </div>
+       </section>
+       <!-- SECTION CONTAINER -->
+       <section class="section container">
+        <h2 class="brand-title">Selected Brands</h2>
+        <div class="brand-container"></div>
+       </section>
+     <!-- SECTIONS CONTAINER -->
+     <section class="section container" id="shop">
+       <div class="section-heading">
+        <div>
+             <h2>FEATURED PRODUCTS</h2>
+        </div>
+        <div class="view-all">
+            View All Products→
+        </div>
+       </div>
+       <!-- PRODUCT GRID -->
+        <div class="product-grid">
+
+            <!--Product Card 1-->
+            <div class="product-card"  data-aos="fade-up" data-aos-delay="100">
+                <span class="discount">sale</span>
+                <span class="heart-btn"><i class='bx bx-heart'></i></span>
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=300" alt="">
+                </div>
+               <div class="product-info">
+                <h3>Samsung Galaxy </h3>
+                <div class="price">
+                    <strong>FCFA 450,000</strong>
+                    <del>FCFA 500,000</del>
+                </div>
+                <div class="star">
+                     <h4> ★★★★★</h4>
+                </div>
+                <button class="add-cart">
+                    Add Cart
+                    <i class='bx bxs-cart'></i>
+                </button>
+               </div>
+            </div>
+
+            <!-- PRODUCT CARD 2 -->
+
+              <div class="product-card"  data-aos="fade-up" data-aos-delay="200">
+                <span class="discount">sale</span>
+                <span class="heart-btn"><i class='bx bx-heart'></i></span>
+                <div class="product-image">
+                    <img src="Champagne iPhone 16 Pro Duo.png" alt="">
+                </div>
+               <div class="product-info">
+                <h3>iPhone 16 Pro </h3>
+                <div class="price">
+                    <strong>FCFA 885,000</strong>
+                    <del>FCFA 787,650</del>
+                </div>
+                <div class="star">
+                     <h4> ★★★★★</h4>
+                </div>
+                <button class="add-cart">
+                    Add Cart
+                    <i class='bx bxs-cart'></i>
+                </button>
+               </div>
+            </div>
+
+            <!-- PRODUCT CARD 3 -->
+
+             <div class="product-card"  data-aos="fade-up" data-aos-delay="300">
+                <span class="discount">sale</span>
+                <span class="heart-btn"><i class='bx bx-heart'></i></span>
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=500" alt="">
+                </div>
+               <div class="product-info">
+                <h3>iPhone 15 Pro Max</h3>
+                <div class="price">
+                    <strong>FCFA 850,000</strong>
+                    <del>FCFA 950,000</del>
+                </div>
+                <div class="star">
+                     <h4> ★★★★★</h4>
+                </div>
+                <button class="add-cart">
+                    Add Cart
+                    <i class='bx bxs-cart'></i>
+                </button>
+               </div>
+            </div>
+            <!-- PRODUCT CARD 4 -->
+
+              <div class="product-card"  data-aos="fade-up" data-aos-delay="400">
+                <span class="discount">sale</span>
+                <span class="heart-btn"><i class='bx bx-heart'></i></span>
+                <div class="product-image">
+                    <img src="OnePlus 12 Green Studio Showcase.png" alt="">
+                </div>
+               <div class="product-info">
+                <h3>OnePlus 12</h3>
+                <div class="price">
+                    <strong>FCFA 50,000</strong>
+                    <del>FCFA 60,000</del>
+                </div>
+                <div class="star">
+                     <h4> ★★★★★</h4>
+                </div>
+                <button class="add-cart">
+                    Add Cart
+                      <i class='bx bxs-cart'></i>
+                </button>
+               </div>
+            </div>
+            <!-- PRODUCT CARD 5 -->
+
+             <div class="product-card"  data-aos="fade-up" data-aos-delay="500">
+                <span class="discount">sale</span>
+                <span class="heart-btn"><i class='bx bx-heart'></i></span>
+                <div class="product-image">
+                  <img src= "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="">
+                </div>
+               <div class="product-info">
+                <h3>Wireless Bluetooth </h3>
+                <div class="price">
+                    <strong>FCFA 35,000</strong>
+                    <del>FCFA 45,000</del>
+                </div>
+                <div class="star">
+                     <h4> ★★★★★</h4>
+                </div>
+                <button class="add-cart">
+                    Add Cart
+                     <i class='bx bxs-cart'></i>
+                </button>
+               </div>
+            </div>
+            <!-- PRODUCT CARD 6 -->
+
+              <div class="product-card"  data-aos="fade-up" data-aos-delay="600">
+                <span class="discount">sale</span>
+                <span class="heart-btn"><i class='bx bx-heart'></i></span>
+                <div class="product-image">
+                    <img src="https://specials-images.forbesimg.com/imageserve/1211718389/960x0.jpg?fit=scale" alt="">
+                </div>
+               <div class="product-info">
+                <h3>AirPod</h3>
+                <div class="price">
+                    <strong>FCFA 5,000</strong>
+                    <del>FCFA 10,000</del>
+                </div>
+                <div class="star">
+                     <h4> ★★★★★</h4>
+                </div>
+                <button class="add-cart">
+                    Add Cart
+                     <i class='bx bxs-cart'></i>
+                </button>
+               </div>
+            </div>
+
+            <!-- PRODUCT CARD 7 -->
+
+             <div class="product-card"  data-aos="fade-up" data-aos-delay="700">
+                <span class="discount">sale</span>
+                <span class="heart-btn"><i class='bx bx-heart'></i></span>
+                <div class="product-image">
+                    <img src="https://www.phoneplacekenya.com/wp-content/uploads/2020/07/Apple-iPhone-12-Pro-a.jpg" alt="">
+                </div>
+               <div class="product-info">
+                <h3>Iphone 12 Pro</h3>
+                <div class="price">
+                    <strong>FCFA 130,000</strong>
+                    <del>FCFA 160,000</del>
+                </div>
+                <div class="star">
+                     <h4> ★★★★★</h4>
+                </div>
+                <button class="add-cart">
+                    Add Cart
+                    <i class='bx bxs-cart'></i>
+                </button>
+               </div>
+            </div>
+
+            <!-- PRODUCT CARD 8 --> 
+
+             <div class="product-card"  data-aos="fade-up" data-aos-delay="800">
+                <span class="discount">sale</span>
+                <span class="heart-btn"><i class='bx bx-heart'></i></span>
+                <div class="product-image">
+                    <img src="https://assets.swappie.com/cdn-cgi/image/width=600,height=600,fit=contain,format=auto/swappie-iphone-17-pro-cosmic-orange-back.png?v=285996a5" alt="">
+                </div>
+               <div class="product-info">
+                <h3>Iphone 17 Pro</h3>
+                <div class="price">
+                    <strong>FCFA 900,000</strong>
+                    <del>FCFA 1,000,000</del>
+                </div>
+                <div class="star">
+                     <h4> ★★★★★</h4>
+                </div>
+                <button class="add-cart">
+                    Add Cart
+                     <i class='bx bxs-cart'></i>
+                </button>
+               </div>
+            </div>
+        </div>
+     </section>
+
+     <!-- NEWSLETTER -->
+
+     <section class="newsletter container" id="contact">
+        <div>
+            <h2>Subscribe to Our NewsLetter</h2>
+            <p>Get the Latest Updates.Offers and more directly in your inbox.</p>
+        </div>
+        <form action="" class="newsletter-form" id="form">
+            <div class="input-box">
+              <input type="email" placeholder="email@gmail.com" id="email">
+              <button type="submit">Subscribe</button>
+            </div>
+              <p id="error-message"></p>
+        </form>
+     </section>
+    
+     
+     <!-- CART BOX -->
+
+     <div class="cart-box">
+        <div class="cart-header">
+            <h2>Shopping <span>Cart</span></h2>
+           <button class="close-cart"><i class='bx bx-x'></i></button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="total">
+                <h3>Total: </h3>
+                <span class="total-price">0</span>
+            </div>
+            <button class="check">Proceed to Check Out</button>
+             <button class="whatsapp-order">
+        <i class="fa-brands fa-whatsapp"></i>
+        Order on WhatsApp
+    </button>
+        </div>
+     </div>
+
+     <!-- BLOG -->
+
+    <section class="section container" id="blog">
+        <div class="section-heading">
+            <div>
+               <span class="late">Latest Blog</span>
+               <h3 class="stay">Stay Updated</h3>
+            </div>
+        </div>
+
+        <!-- BLOG GRID -->
+         <div class="blog-grid">
+
+            <!--BLOG CARD 1-->
+
+            <div class="blog-card">
+                <div class="blog-image">
+                    <img src="photo-white.webp" alt="">
+                </div>
+                <div class="blog-info">
+                    <h3>Top 5 SmartPhones To Buy in 2026</h3>
+                    <p>Nov 26 2026</p>
+                </div>
+            </div>
+
+             <!--BLOG CARD 2 -->
+
+            <div class="blog-card">
+                <div class="blog-image">
+                    <img src="airpod-removebg-preview.png" alt="">
+                </div>
+                <div class="blog-info">
+                    <h3>How to Choose the Right  EarBuds</h3>
+                    <p>Nov 10 2026</p>
+                </div>
+            </div>
+
+             <!--BLOG CARD 3-->
+
+            <div class="blog-card">
+                <div class="blog-image">
+                    <img src="powerbank-removebg-preview.png" alt="">
+                </div>
+                <div class="blog-info">
+                    <h3>Mobile Accessories You Must Have</h3>
+                    <p>Nov 15 2026</p>
+                </div>
+            </div>
+         </div>
+    </section>
+
+
+
+    <!--FLASH SALES -->
+    <section class="section container" id="flashsales">
+        <div class="section-heading">
+            <div>
+                <h2>FLASH SALES <i data-lucide="zap" class="zap"></i></h2>
+                <p class="hurry">Hurry Limited Time Offer!</p>
+            </div>
+            <div class="count-down">
+                <span>Ends in:</span>
+                 <b id="countDown">5:00:00</b>
+            </div>
+        </div>
+        <div class="product-grids">
+
+
+            <!-- PRODUCT CARD 1 -->
+              <div class="product-card">
+                <span class="discount">sale</span>
+                <span class="heart-btn"><i class='bx bx-heart'></i></span>
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=500" alt="">
+                </div>
+               <div class="product-info">
+                <h3>iPhone 15 Pro Max</h3>
+                <div class="price">
+                    <strong>FCFA 850,000</strong>
+                    <del>FCFA 950,000</del>
+                </div>
+                <div class="star">
+                     <h4> ★★★★★</h4>
+                </div>
+                <button class="add-cart">
+                    Add Cart
+                    <i class='bx bxs-cart'></i>
+                </button>
+               </div>
+            </div>
+
+            <!-- PRODUCT CARD 2 -->
+
+
+             <div class="product-card">
+                <span class="discount">sale</span>
+                <span class="heart-btn"><i class='bx bx-heart'></i></span>
+                <div class="product-image">
+                  <img src= "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="">
+                </div>
+               <div class="product-info">
+                <h3>Wireless Bluetooth </h3>
+                <div class="price">
+                    <strong>FCFA 35,000</strong>
+                    <del>FCFA 45,000</del>
+                </div>
+                <div class="star">
+                     <h4> ★★★★★</h4>
+                </div>
+                <button class="add-cart">
+                    Add Cart
+                    <i class='bx bxs-cart'></i>
+                </button>
+               </div>
+            </div>
+             <!-- PRODUCT CARD 3-->
+
+
+             <div class="product-card">
+                <span class="discount">sale</span>
+                <span class="heart-btn"><i class='bx bx-heart'></i></span>
+                <div class="product-image">
+                    <img src="https://assets.swappie.com/cdn-cgi/image/width=600,height=600,fit=contain,format=auto/swappie-iphone-17-pro-cosmic-orange-back.png?v=285996a5" alt="">
+                </div>
+               <div class="product-info">
+                <h3>Iphone 17 Pro</h3>
+                <div class="price">
+                    <strong>FCFA 900,000</strong>
+                    <del>FCFA 1,000,000</del>
+                </div>
+                <div class="star">
+                     <h4> ★★★★★</h4>
+                </div>
+                <button class="add-cart">
+                    Add Cart
+                    <i class='bx bxs-cart'></i>
+                </button>
+               </div>
+            </div>
+
+             <!-- PRODUCT CARD 4 -->
+
+
+             <div class="product-card">
+                <span class="discount">sale</span>
+                <span class="heart-btn"><i class='bx bx-heart'></i></span>
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=300" alt="">
+                </div>
+               <div class="product-info">
+                <h3>Samsung Galaxy </h3>
+                <div class="price">
+                    <strong>FCFA 450,000</strong>
+                    <del>FCFA 500,000</del>
+                </div>
+                <div class="star">
+                     <h4> ★★★★★</h4>
+                </div>
+                <button class="add-cart">
+                    Add Cart
+                    <i class='bx bxs-cart'></i>
+                </button>
+               </div>
+            </div>
+
+
+
+
+        </div>
+
+    </section>
+
+    <!--- REVIEW -->
+    <section class="section container">
+        <div class="section-heading">
+            <div>
+                <span class="rev">Customer Reviews</span>
+                <h3 class="view">What Our Client Says</h3>
+            </div>
+        </div>
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <!--CARD 1---->
+                <div class="swiper-slide">
+                   
+                    <div class="testimonial-card">
+                        <div class="card-image">
+                            <img src="https://img.magnific.com/free-photo/young-bearded-man-with-striped-shirt_273609-5677.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+                            <div class="card-text">
+                                 <h3>DAVID M.</h3>
+                           <h4>★★★★★</h4>
+                          <p>"Mobile Gadget offers the best service!
+                            Fast delivery and genuine products."</p>
+                        </div>
+                            </div>
+                    </div>
+                </div>
+                <!-- CARD 2 -->
+                 <div class="swiper-slide">
+                   
+                    <div class="testimonial-card">
+                        <div class="card-image">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkex2RVv4wY6_qch3qrBEeDEEFUokPSvIjdawiTy20oibVbR731T8LOnU&s=10" alt="">
+                            <div class="card-text">
+                                <h3>Sarah Taylor.</h3>
+                        <h4>★★★★★</h4>
+                        <p>"The Quality is Excellent and the price are unbeatable.
+                            I will definitely shop again."</p>
+                            </div>
+                        </div>
+                       
+                    </div>
+                </div>
+
+                <!-- CARD 3-->
+
+                 <div class="swiper-slide">
+                   
+                    <div class="testimonial-card">
+                        <div class="card-image">
+                            <img src="https://ucasports.com/images/2025/7/31/Dude_Person.jpg" alt="">
+                            <div class="card-text">
+                                 <h3>David Wilson.</h3>
+                        <h4>★★★★★</h4>
+                        <p>"Amazing Store!Fast Delivery
+                             And excellent Service."</p>
+                            </div>
+                        </div>
+                       
+                    </div>
+                </div>
+
+                 <!-- CARD 4-->
+
+                 <div class="swiper-slide">
+                   
+                    <div class="testimonial-card">
+                        <div class="card-image">
+                            <img src="https://t3.ftcdn.net/jpg/05/43/81/34/360_F_543813442_xjCP4hC52tRTSVp52LSEWr4A12YNyS0l.jpg" alt="">
+                            <div class="card-text">
+                                <h3>Sarah Carter.</h3>
+                        <h4>★★★★★</h4>
+                        <p>"Amazing Store!Fast Delivery And excellent 
+                            Service."</p>
+                            </div>   
+                        </div>
+                    </div>
+                </div>
+            </div>
+              <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+        </div>
+
+    </section>
+     <!-- FOOTER -->
+
+
+
+      <footer class="footer">
+        <div class="footer-grid ">
+            <div class="footer-about">
+                <a href="#" class="log">MOBILE <span class="pan">GADGET</span></a>
+                <p>SmartPhones.BetterLife.</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class='bx bxl-whatsapp'></i></a>
+                    <a href="#"><i class='bx bxl-tiktok' ></i></a>
+                </div>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#shop">Shop</a>
+                <a href="#about">About</a>
+                <a href="#blog">Blog</a>
+                <a href="#category">Categories</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div>
+                <h3>Categories</h3>
+                <a href="#">SmartPhones</a>
+                <a href="#">EarBuds</a>
+                <a href="#">Smartwatches</a>
+                <a href="#">Tablets</a>
+                <a href="#">Accessories</a>
+            </div>
+            <div>
+                <h3>Support</h3>
+                <a href="#">FAQs</a>
+                <a href="#">Shipping Policy</a>
+                <a href="#">Return Policy</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms and Conditions</a>
+            </div>
+            <div>
+                <h3>Contacts</h3>
+                <div class="link">
+                    <a href="#">
+                    <i class='bx bx-phone'></i>
+                    +237 676-852-147
+                </a>
+                </div>
+              <div class="link">
+                 <a href="#">
+                    <i class='bx bx-envelope'></i>
+                    support@mobile.com
+                </a>
+              </div>
+              <div class="link"> 
+                <a href="#">
+                    <i class='bx bxs-location-plus'></i>
+                    Yaounde,Cameroon
+                </a>
+                </div>
+                
+            </div>
+        </div>
+        <div class="copy-right">
+            <p>&copy;2026mobilegadget.All right reserved.</p>
+        </div>
+      </footer>
+      <!-- BACK TO TOP -->
+
+
+       <a href="#home" class="back-to-top">
+          <i class="fas fa-arrow-up"></i>
+       </a>
+       <!---- scroll js-->
+       <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+       <!-- LUCIDE -->
+       <script src="https://unpkg.com/lucide@latest"></script>
+       <!-- SWIPER-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
